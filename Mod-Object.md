@@ -1,6 +1,6 @@
 An instance of the `Mod` class is called a `Mod object`
 
-Syntax: `{url} : {key}` means the value at the URL (a JSON) with the key.
+Syntax: `{url} : {key}` means the value at the URL (a JSON) with the key. {querry} means the querry sent to modrinth,as described in the Querry section.
 
 It has the following attributes:  
 1.`self.id`: the id of the mod, as returned by `api.modrinth.com/mod?{querry}, index 0: mod_id (minus the "local-")`  
