@@ -5,15 +5,15 @@ This project is built on Windows  (win32x64). Please report any Unix (posix), or
 
 # The kilt.search function
 
-**Usage: `kilt.search(search="", mod_id=None, id_array=[], saveIcon=False, logging_level=logging.INFO, crash=False, modlist=None,
-           filemode="w", openweb=False, output=True, outputfile=None, index="relevance",
+**Usage: `kilt.search(search="", mod_id=None, logging_level=config.global_level, modlist=config.modlist_enabled_by_default,
+           index="relevance",
            offset=0,
-           limit=10, saveDescriptionToFile=None, web_save=None, download_folder=None, search_array=[],
+           limit=10, saveDescriptionToFile=config.save_description_by_default, search_array=[],
            repeat=1)`**
 
 
 If you simply run:
-`import kilt`
-`kilt.search("sodium").name`
+`from kilt import labrinth`
+`labrinth.search("sodium")[0].name`
 in the Python Shell, you should get "Sodium" as the result. 
-I'll explain this. 
+It searches modrinh using labrinth then gets the 1st (0th) result, and gets it's name.
