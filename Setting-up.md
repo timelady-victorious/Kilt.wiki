@@ -8,5 +8,6 @@ OR FOR PYPI RELEASE WHEN READY:
 `pip install kilt`   
 
 # Usage.   
-`from kilt import labrinth, config, error`   
-#see docs.
+`from kilt import config`  
+#runtime configs.  
+`from kilt import labrinth, error`
