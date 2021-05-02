@@ -9,3 +9,6 @@ Code:
 `print(mod.name)`    
 OUTPUT:    
 >"Oh The Biomes You'll Go" (currently the most popular forge exclusive mod on modrinth, may change)
+
+You can also use licenses and mcversions like you'd expect, with labrinth.get(license="mit", mcversions=[1.16])
+
