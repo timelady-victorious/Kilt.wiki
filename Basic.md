@@ -19,8 +19,8 @@ If you simply run:
 in the Python Shell, you should get "Sodium" as the result. 
 It searches modrinh using labrinth then gets the 1st (0th) result, and gets it's name.
 
-Search: The thing to search for. DEFAULT: ""       
-mod_id (Incompatible with search): Directly get  the mod from its id. Faster. DEFAULT: None      
-logging_level: The level of logging for Kilt. See [Runtime Config](../Runtime-Configuration) for details on the value.DEFAULT: logging.WARNING    
-modlist: Where to save the list of mods (along with their authors and icons) in a HTML. When False, don't save it. DEFAULT: False    
-index: How to search modrinth. Options are: {"newest", "updated", "downloads", "relevance"}. DEFAULT: "relevance" unless search is "", then its "newest"
+Search: The thing to search for. DEFAULT: ""        
+mod_id (Incompatible with search): Directly get  the mod from its id. Faster. DEFAULT: None       
+logging_level: The level of logging for Kilt. See [Runtime Config](../Runtime-Configuration) for details on the value.DEFAULT: logging.WARNING        
+modlist: Where to save the list of mods (along with their authors and icons) in a HTML. When False, don't save it. DEFAULT: False     
+index: How to search modrinth. Options are: {"newest", "updated", "downloads", "relevance"}. DEFAULT: "relevance" unless search is "", then its "newest"              
